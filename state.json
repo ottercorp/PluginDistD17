@@ -1847,9 +1847,9 @@
           }
         },
         "SimpleTweaksPlugin": {
-          "BuiltCommit": "987a92aac34bb324f9292f18eec11fe80b39cf51",
-          "TimeBuilt": "2026-12-03T10:03:36.7383316+00:00",
-          "EffectiveVersion": "1.15.0.8",
+          "BuiltCommit": "227f8bdcf9d94de02c9f627aaf0133830eafe41c",
+          "TimeBuilt": "2026-12-03T10:27:08.1749898+00:00",
+          "EffectiveVersion": "1.15.0.9",
           "MinimumVersion": null,
           "Changelogs": {
             "1.14.0.2": {
@@ -1947,6 +1947,26 @@
             "1.15.0.8": {
               "TimeReleased": "2026-12-03T10:03:36.7383577+00:00",
               "Changelog": "CN 7.5 \u8DE8\u754C\u4F20\u9001\u7B80\u5316\u754C\u9762\u6309\u539F\u5927\u533A\u5206\u56DB\u5217\uFF0C\u6807\u8BB0\u5F53\u524D\u548C\u539F\u59CB\u670D\u52A1\u5668",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "KamiToolKit",
+                  "Version": "1.1.23"
+                }
+              ],
+              "Reviewer": "OtterCorp",
+              "Submitter": "MapleRecall"
+            },
+            "1.15.0.9": {
+              "TimeReleased": "2026-12-03T10:27:08.1750203+00:00",
+              "Changelog": "CN 7.5 \u8DE8\u754C\u4F20\u9001\u7B80\u5316\u754C\u9762\u65B0\u589E\u300C\u624B\u6C14\u4E0D\u9519\u300D\u968F\u673A\u9009\u670D\u548C\u5E95\u90E8\u5206\u9694\u7EBF",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
