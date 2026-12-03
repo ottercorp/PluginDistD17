@@ -507,9 +507,9 @@
           }
         },
         "ChatTwo": {
-          "BuiltCommit": "bee0e2e122509bf62b06cce01a21e1b0802e6046",
-          "TimeBuilt": "2026-06-23T11:21:47.9567237+00:00",
-          "EffectiveVersion": "1.40.4.0",
+          "BuiltCommit": "c550a8ad8f949a9a3dd80582b0987c7a330be794",
+          "TimeBuilt": "2026-12-03T10:03:50.0220004+00:00",
+          "EffectiveVersion": "1.41.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.34.1.0": {
@@ -1079,6 +1079,102 @@
             "1.40.4.0": {
               "TimeReleased": "2026-06-23T11:21:47.9567254+00:00",
               "Changelog": "\u79FB\u9664Mare\u96C6\u6210\uFF0C\u56E0\u4E3A\u4EE5\u524D\u5C31\u662F\u5206\u79BB\u914D\u7F6E\uFF0C\u7406\u8BBA\u4E0A\u4E0D\u5E94\u8BE5\u51FA\u9519\uFF0C\u5982\u6709\u95EE\u9898\u8BF7\u5220\u9664\u914D\u7F6E\u91CD\u65B0\u5B89\u88C5\u3002",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "MessagePack",
+                  "Version": "3.1.7"
+                },
+                {
+                  "Key": "Microsoft.Data.Sqlite",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "morelinq",
+                  "Version": "4.4.0"
+                },
+                {
+                  "Key": "Pidgin",
+                  "Version": "3.3.0"
+                },
+                {
+                  "Key": "SixLabors.ImageSharp",
+                  "Version": "3.1.12"
+                },
+                {
+                  "Key": "Watson.Lite",
+                  "Version": "6.3.9"
+                },
+                {
+                  "Key": "CavemanTcp",
+                  "Version": "2.0.9"
+                },
+                {
+                  "Key": "IpMatcher",
+                  "Version": "1.0.5"
+                },
+                {
+                  "Key": "MessagePack.Annotations",
+                  "Version": "3.1.7"
+                },
+                {
+                  "Key": "MessagePackAnalyzer",
+                  "Version": "3.1.7"
+                },
+                {
+                  "Key": "Microsoft.Data.Sqlite.Core",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "Microsoft.NET.StringTools",
+                  "Version": "17.11.4"
+                },
+                {
+                  "Key": "RegexMatcher",
+                  "Version": "1.0.9"
+                },
+                {
+                  "Key": "SQLitePCLRaw.bundle_e_sqlite3",
+                  "Version": "2.1.10"
+                },
+                {
+                  "Key": "SQLitePCLRaw.core",
+                  "Version": "2.1.10"
+                },
+                {
+                  "Key": "SQLitePCLRaw.lib.e_sqlite3",
+                  "Version": "2.1.10"
+                },
+                {
+                  "Key": "SQLitePCLRaw.provider.e_sqlite3",
+                  "Version": "2.1.10"
+                },
+                {
+                  "Key": "Timestamps",
+                  "Version": "1.0.11"
+                },
+                {
+                  "Key": "UrlMatcher",
+                  "Version": "3.0.1"
+                },
+                {
+                  "Key": "Watson.Core",
+                  "Version": "6.3.9"
+                }
+              ],
+              "Reviewer": "OtterCorp",
+              "Submitter": "MeowZWR"
+            },
+            "1.41.2.0": {
+              "TimeReleased": "2026-12-03T10:03:50.0220023+00:00",
+              "Changelog": "Updated commit hash and cleared changelog.\n\n## \uD83E\uDDA6\u8FD9\u4E2APR\u505A\u4E86\u5565\uFF1F\n\u003C!-- \u628A [ ] \u6539\u6210 [x] \u52FE\u4E0A  --\u003E\n- [x] \u2B06\uFE0F \u540C\u6B65\u4E0A\u6E38\n- [ ] \uD83C\uDC04 \u6C49\u5316\n- [ ] \uD83D\uDEE0\uFE0F \u9002\u914D\u56FD\u670D\n- [ ] \uD83D\uDC1E \u4FEEBug\uFF08\u63D2\u4EF6\u672C\u8EABBug\u8BF7\u4F18\u5148\u63D0\u4EA4\u5230\u539FRepo\uFF09\n- [ ] \uD83C\uDD95 \u65B0\u63D2\u4EF6\uFF08\u975E\u56FD\u670D\u7279\u4F9B\u8BF7\u4F18\u5148\u63D0\u4EA4\u5230\u4E0A\u6E38\uFF09\n\n## \uD83D\uDCC3\u8BE6\u7EC6\u8BF4\u660E\n\n* \u6CA1\u6709\n\u003C!-- \u6CA1\u6709\u5C31\u4E0D\u5199\u5427 --\u003E\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\u003Cbr\u003E\u003Cbr\u003E\u003Cbr\u003E\n\n\u003E ### \u2728Tips\n\u003E * \u4E0A\u6E38\uD83D\uDC10[GoatCorp](https://github.com/goatcorp/DalamudPluginsD17)\n\u003E * \u56DE\u590D \u0060@aonyxbot rebuild\u0060 \u6765\u89E6\u53D1 Build\n\u003E * \u6709\u95EE\u9898\uFF1F\u627EReview\uFF1F\u8FDB\u6CDB\u736D\u9891\u9053\u770B\u770B\u5427!\n\u003E [\u3010\u827E\u6B27\u6CFD\u4E9A\u6CDB\u736D\u4FDD\u62A4\u534F\u4F1A\u3011](https://pd.qq.com/s/adka09q6e)\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -1751,9 +1847,9 @@
           }
         },
         "SimpleTweaksPlugin": {
-          "BuiltCommit": "6fd408b5927c724e60eb4f31fb69da367ea47e43",
-          "TimeBuilt": "2026-06-28T18:19:54.5094597+00:00",
-          "EffectiveVersion": "1.15.0.7",
+          "BuiltCommit": "987a92aac34bb324f9292f18eec11fe80b39cf51",
+          "TimeBuilt": "2026-12-03T10:03:36.7383316+00:00",
+          "EffectiveVersion": "1.15.0.8",
           "MinimumVersion": null,
           "Changelogs": {
             "1.14.0.2": {
@@ -1831,6 +1927,26 @@
             "1.15.0.7": {
               "TimeReleased": "2026-06-28T18:19:54.5094826+00:00",
               "Changelog": "CN 7.5 Update (1.15.0.7)",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "KamiToolKit",
+                  "Version": "1.1.23"
+                }
+              ],
+              "Reviewer": "OtterCorp",
+              "Submitter": "MapleRecall"
+            },
+            "1.15.0.8": {
+              "TimeReleased": "2026-12-03T10:03:36.7383577+00:00",
+              "Changelog": "CN 7.5 \u8DE8\u754C\u4F20\u9001\u7B80\u5316\u754C\u9762\u6309\u539F\u5927\u533A\u5206\u56DB\u5217\uFF0C\u6807\u8BB0\u5F53\u524D\u548C\u539F\u59CB\u670D\u52A1\u5668",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
