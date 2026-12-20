@@ -1159,9 +1159,9 @@
           }
         },
         "Umbra": {
-          "BuiltCommit": "515a0cda40113cd551b514c5e941c732ab5b73ad",
-          "TimeBuilt": "2026-07-31T15:19:01.6311811+00:00",
-          "EffectiveVersion": "3.1.17.0",
+          "BuiltCommit": "5664d1c3c880e9aaae31c5e4446013c8a8090087",
+          "TimeBuilt": "2026-12-20T03:14:31.3617449+00:00",
+          "EffectiveVersion": "3.1.19.0",
           "MinimumVersion": null,
           "Changelogs": {
             "3.1.11.0": {
@@ -1407,6 +1407,42 @@
                 {
                   "Key": "DotNet.ReproducibleBuilds",
                   "Version": "1.2.39"
+                },
+                {
+                  "Key": "System.Reflection.MetadataLoadContext",
+                  "Version": "9.0.4"
+                },
+                {
+                  "Key": "SkiaSharp",
+                  "Version": "3.118.0-preview.1.2"
+                },
+                {
+                  "Key": "SkiaSharp.NativeAssets.macOS",
+                  "Version": "3.118.0-preview.1.2"
+                },
+                {
+                  "Key": "SkiaSharp.NativeAssets.Win32",
+                  "Version": "3.118.0-preview.1.2"
+                }
+              ],
+              "Reviewer": "OtterCorp",
+              "Submitter": "MeowZWR"
+            },
+            "3.1.19.0": {
+              "TimeReleased": "2026-12-20T03:14:31.3617877+00:00",
+              "Changelog": "## \uD83E\uDDA6\u8FD9\u4E2APR\u505A\u4E86\u5565\uFF1F\n\u003C!-- \u628A [ ] \u6539\u6210 [x] \u52FE\u4E0A  --\u003E\n- [ ] \u2B06\uFE0F \u540C\u6B65\u4E0A\u6E38\n- [ ] \uD83C\uDC04 \u6C49\u5316\n- [ ] \uD83D\uDEE0\uFE0F \u9002\u914D\u56FD\u670D\n- [ ] \uD83D\uDC1E \u4FEEBug\uFF08\u63D2\u4EF6\u672C\u8EABBug\u8BF7\u4F18\u5148\u63D0\u4EA4\u5230\u539FRepo\uFF09\n- [ ] \uD83C\uDD95 \u65B0\u63D2\u4EF6\uFF08\u975E\u56FD\u670D\u7279\u4F9B\u8BF7\u4F18\u5148\u63D0\u4EA4\u5230\u4E0A\u6E38\uFF09\n\n## \uD83D\uDCC3\u8BE6\u7EC6\u8BF4\u660E\n\n* \u6CA1\u6709\n\u003C!-- \u6CA1\u6709\u5C31\u4E0D\u5199\u5427 --\u003E\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\u003Cbr\u003E\u003Cbr\u003E\u003Cbr\u003E\n\n\u003E ### \u2728Tips\n\u003E * \u4E0A\u6E38\uD83D\uDC10[GoatCorp](https://github.com/goatcorp/DalamudPluginsD17)\n\u003E * \u56DE\u590D \u0060@aonyxbot rebuild\u0060 \u6765\u89E6\u53D1 Build\n\u003E * \u6709\u95EE\u9898\uFF1F\u627EReview\uFF1F\u8FDB\u6CDB\u736D\u9891\u9053\u770B\u770B\u5427!\n\u003E [\u3010\u827E\u6B27\u6CFD\u4E9A\u6CDB\u736D\u4FDD\u62A4\u534F\u4F1A\u3011](https://pd.qq.com/s/adka09q6e)\n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MeowZWR/drawing.git",
+                  "Version": "6ee5452a788dd5b3b6e034c61e680d810aac9622"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
                 },
                 {
                   "Key": "System.Reflection.MetadataLoadContext",
@@ -1735,9 +1771,9 @@
           }
         },
         "SimpleTweaksPlugin": {
-          "BuiltCommit": "227f8bdcf9d94de02c9f627aaf0133830eafe41c",
-          "TimeBuilt": "2026-12-03T10:27:08.1749898+00:00",
-          "EffectiveVersion": "1.15.0.9",
+          "BuiltCommit": "497961144dfa6b50016f1167ffe7acebf5bda84f",
+          "TimeBuilt": "2026-12-20T03:14:44.465988+00:00",
+          "EffectiveVersion": "1.15.0.10",
           "MinimumVersion": null,
           "Changelogs": {
             "1.14.0.2": {
@@ -1871,6 +1907,26 @@
               ],
               "Reviewer": "OtterCorp",
               "Submitter": "MapleRecall"
+            },
+            "1.15.0.10": {
+              "TimeReleased": "2026-12-20T03:14:44.4659893+00:00",
+              "Changelog": "CN 7.5 \u8DE8\u754C\u4F20\u9001\u7B80\u5316\u754C\u9762\u65B0\u589E\u300C\u624B\u6C14\u4E0D\u9519\u300D\u968F\u673A\u9009\u670D\u548C\u5E95\u90E8\u5206\u9694\u7EBF",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "KamiToolKit",
+                  "Version": "1.1.23"
+                }
+              ],
+              "Reviewer": "OtterCorp",
+              "Submitter": "subjadeites"
             }
           }
         },
@@ -3174,6 +3230,13 @@
       "Version": "7.0.0",
       "ReviewedBy": "OtterCorp",
       "ReviewedAt": "2026-09-09T12:01:15.5757445Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MeowZWR/drawing.git",
+      "Version": "6ee5452a788dd5b3b6e034c61e680d810aac9622",
+      "ReviewedBy": "OtterCorp",
+      "ReviewedAt": "2026-12-20T03:14:31.3954633Z"
     }
   ]
 }
