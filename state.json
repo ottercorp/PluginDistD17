@@ -2673,6 +2673,30 @@
               "Submitter": "wozaiha"
             }
           }
+        },
+        "SilverDasher": {
+          "BuiltCommit": "c329bedb3e4ef1f2e6a51d4abeb9bcf001e8fb6a",
+          "TimeBuilt": "2026-12-30T16:31:33.2345424+00:00",
+          "EffectiveVersion": "0.7.0.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "0.7.0.0": {
+              "TimeReleased": "2026-12-30T16:31:33.2345811+00:00",
+              "Changelog": "\u536B\u6708\u7248\u9996\u6B21\u53D1\u5E03",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "OtterCorp",
+              "Submitter": "ClayLivince"
+            }
+          }
         }
       }
     }
